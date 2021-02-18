@@ -10,7 +10,7 @@ The tags follow the format `diet:[group name]`.
 
 In order to begin, we'll need to create a data pack first of all. Navigate to the world save in your Minecraft root folder, probably at `.minecraft/saves/(world-name)` and then navigate to the datapacks folder (or create one if it's not already there). If you're not using any data packs, this folder will be empty. Create a new folder for your data pack, call it anything you want. Then go into that folder, so you should be in `.minecraft/saves/(world-name)/datapacks/(datapack-name)`.
 
-Once you're inside, create a pack.mcmeta file, named exactly like that. Open the file and fill it with this:
+Once you're inside, create a `pack.mcmeta` file, named exactly like that. Open the file and fill it with this:
 ```
 {
   "pack": {
