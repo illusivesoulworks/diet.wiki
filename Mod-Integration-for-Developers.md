@@ -60,3 +60,6 @@ And that's really it. Just send the appropriate message with the right message t
 ## Examples
 
 - [Culinary Construct](https://github.com/TheIllusiveC4/CulinaryConstruct/blob/master/src/main/java/top/theillusivec4/culinaryconstruct/common/integration/DietIntegration.java)
+
+## Comments? Concerns?
+Diet is a new mod and so the API and integration methods are currently experimental. If you have concerns or suggestions about improvements, please open an issue on the [issue tracker](https://github.com/TheIllusiveC4/Diet/issues) and I'll be in touch to begin a discussion.
