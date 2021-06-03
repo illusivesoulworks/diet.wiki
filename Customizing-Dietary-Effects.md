@@ -143,7 +143,7 @@ Start a new status effect entry by typing ``[[effects.status_effects]]`` **one i
 - A list of origins that this condition is testing against
 - The names correspond to the identifier of the origin (i.e. "origins:arachnid")
 
-`originsMatch` - `string`
+`matchOrigins` - `string`
 
 - The match method used for the origins condition testing
 - Possible values:
@@ -156,7 +156,7 @@ Start a new status effect entry by typing ``[[effects.status_effects]]`` **one i
 - A list of powers that this condition is testing against
 - The names correspond to the identifier of the power (i.e. "origins:carnivore")
 
-`powersMatch` - `string`
+`matchPowers` - `string`
 
 - The match method used for the powers condition testing
 - Possible values:
