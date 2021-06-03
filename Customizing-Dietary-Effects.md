@@ -133,3 +133,33 @@ Start a new status effect entry by typing ``[[effects.status_effects]]`` **one i
   - `"none"` - Condition passes if none of the groups meet the threshold.
   - `"every"` - Condition passes if at least one group meets the threshold. In addition, looks for each group that passes the condition and amplifies the effect's power for each one.
     - Example: If three groups pass an `"every"` test, then a "Strength I" potion effect becomes "Strength III"
+
+### Mod Compatibility - Fields
+
+#### Origins
+
+`origins` - `string[]`
+
+- A list of origins that this condition is testing against
+- The names correspond to the identifier of the origin (i.e. "origins:arachnid")
+
+`originsMatch` - `string`
+
+- The match method used for the origins condition testing
+- Possible values:
+  - `"all"` - Condition passes if all of the origins are present.
+  - `"any"` - Condition passes if any of the origins are present.
+  - `"none"` - Condition passes if none of the origins are present.
+
+`powers` - `string[]`
+
+- A list of powers that this condition is testing against
+- The names correspond to the identifier of the power (i.e. "origins:carnivore")
+
+`powersMatch` - `string`
+
+- The match method used for the powers condition testing
+- Possible values:
+  - `"all"` - Condition passes if all of the powers are present.
+  - `"any"` - Condition passes if any of the powers are present.
+  - `"none"` - Condition passes if none of the powers are present.
