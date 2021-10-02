@@ -50,6 +50,15 @@ You can put as many values as you want here but they must all be comma separated
 ```
 If you do not know the registry name of the item you want to add, you can see it in-game by using F3+H to activate advanced tooltips and hovering over the item.
 
+If you want to **remove** items from a tag, Forge provides an additional `remove` array for the json file:
+```
+{
+  "replace": "false",
+  "values": ["examplemod:bacon", "examplemod:cheese"],
+  "remove": ["examplemod:fish"]
+}
+```
+
 You can verify that you've added the item in properly by looking at the item's tooltip because the item will list the food groups they belong in.
 
 And that's it! If you have any questions or need help troubleshooting, please feel free to contact the developer directly.
