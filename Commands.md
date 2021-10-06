@@ -53,13 +53,6 @@ Pauses the diet system for `target`. They will no longer receive dietary effects
 
 Resumes the diet system for `target`. They will receive dietary effects again and begin to gain/lose diet values.
 
-# `/diet reset`
-**Arguments**: `<target>`
-
-**Example**: `/diet reset Player1`
-
-Resets all food groups of `target` to the default values from the configuration.
-
 # `/diet export`
 
 All export commands will export a `diet.csv` file to the `logs` folder. 
