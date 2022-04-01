@@ -117,11 +117,11 @@ Start a new status effect entry by typing ``[[effects.status_effects]]`` **one i
 
 `above` - `decimal`
 
-- A decimal value between `0.0` and `1.0` that indicates the lower bound that the value must be above
+- A decimal value between `0.0` and `1.0` that indicates the lower bound that the value must be at or above
 
 `below` - `decimal`
 
-- A decimal value between `0.0` and `1.0` that indicates the upper bound that the value must be below
+- A decimal value between `0.0` and `1.0` that indicates the upper bound that the value must be at or below
 
 `match` - `string`
 
