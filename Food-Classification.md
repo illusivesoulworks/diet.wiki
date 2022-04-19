@@ -4,6 +4,18 @@ Please see the general overview of the tag system at [the Minecraft wiki](https:
 
 The tags follow the format `diet:[group name]`.
 
+## Special Tags
+
+### `diet:ingredients`
+
+Adding items to this tag prevents the item from contributing its food groups as a crafting component of other items. This is useful for adding foods that may have food groups themselves but should not contribute to any other item's food groups, such as condiments or seasoning that conceptually do not add enough to a food item to also add its food groups.
+
+Note that this tag is only useful if Diet's default value generator is turned on in the configuration options. Otherwise, food groups rely solely on the item's tagging information rather than its crafting components.
+
+### `diet:special_food`
+
+Adding items to this tag forcibly adds food groups to the item regardless of whether it is considered edible or not. This is useful for items like cakes that are essentially blocks that proxy food items only when placed and interacted with. The cake itself is not edible but it should still provide information about its food groups, so it should be placed in this tag in addition to its food group tags in order to provide that information. The tooltip for such foods will only display its food groups and not the value provided (since such information cannot be obtained directly from the item itself).
+
 ## Guided Walkthrough
 
 ### Creating a data pack
