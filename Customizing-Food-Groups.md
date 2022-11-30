@@ -36,3 +36,5 @@ Example translation entry:
 ```
 "groups.diet.grains.name": "Grains",
 ```
+
+These entries need to be placed in the localization files of a custom resource pack. For further information about creating a resource pack, please refer to [this guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_resource_pack).
